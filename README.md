@@ -1,42 +1,49 @@
 # Hi, I'm Muneer Usman 👋
 
-### Web Developer | Learning, Building & Growing
+### Web Developer | Building with Next.js, TypeScript & PostgreSQL
 
-Welcome to my GitHub profile!
+I'm a web developer documenting my journey of learning, building real-world applications, and growing my software development skills.
 
-I'm a web developer documenting my journey of learning, building real-world projects and improving my skills.
+I believe in learning by building — turning ideas into practical projects and improving with every challenge.
 
-## 🚀 What I'm Working On
+## 🚀 What I'm Building
 
-My current major project is the **Bilaal International Academy Website and Results Management System**.
+### Bilaal International Academy — Website & Results Management System
 
-Through this project, I'm gaining practical experience in full-stack development, database management, authentication, testing and problem-solving.
+My main project is a school website and results management system designed for Bilaal International Academy.
 
-## 🛠️ Technologies I'm Working With
+Working on this project has given me practical experience with:
 
-- Next.js
-- TypeScript
-- JavaScript
-- PostgreSQL
-- Prisma
-- Tailwind CSS
+- Full-stack web development
+- Database design and management
+- Authentication and role-based access control
+- Results processing and report-card generation
+- Testing, security and problem-solving
+
+## 🛠️ Technologies & Tools
+
+- **Frontend:** Next.js, React, TypeScript, JavaScript, Tailwind CSS
+- **Backend:** Next.js API routes, Node.js
+- **Database:** PostgreSQL, Prisma ORM
+- **Tools:** Git, GitHub, Google Antigravity
 
 ## 🌱 Currently Learning
 
-- Full-stack web development
-- Software architecture
-- Database design
-- Application security and testing
+- Building reliable full-stack applications
+- Writing cleaner and more maintainable code
+- Database architecture and security
+- Software testing and debugging
+- Professional development workflows with Git and GitHub
 
 ## 🎯 My Goal
 
-To keep learning, build useful software, solve real-world problems and grow as a developer.
+To grow into a skilled software developer by consistently learning, building meaningful projects, sharing my progress, and solving real-world problems through technology.
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Muneer Usman](https://linkedin.com/in/muneer-usman-b2614b376)
-- GitHub: [@Muneerusman](https://github.com/Muneerusman)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/muneer-usman-b2614b376/)
+- **GitHub:** [Muneerusman](https://github.com/Muneerusman)
 
 ---
 
-*Learning by building. Growing one project at a time.*
+⭐ Thanks for visiting my profile. I'm always learning, building and growing!
